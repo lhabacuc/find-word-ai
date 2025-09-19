@@ -16,7 +16,8 @@ from os.path import isfile
 
 # função para contar ocorrencias
 def conte_all_ocorrencias(texto):
-	palavras = texto.split()
+	texto1 = texto.lowe()
+	palavras = texto1.split()
 	contagem = {}
 	for palavra in palavras:
 		if palavra in contagem:
